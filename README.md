@@ -35,7 +35,7 @@
 
 <!-- LATEST_RELEASE_START -->
 ## Latest Release Info
-- Version: pending
-- PR Title: pending
-- Chuck Norris Joke: pending
+- Version: v1.0.1
+- PR Title:  Add CI/CD pipeline with GitHub Actions
+- Chuck Norris Joke: Chuck Norris knows how many licks it takes to get to the center of a tootsie roll pop.
 <!-- LATEST_RELEASE_END -->
